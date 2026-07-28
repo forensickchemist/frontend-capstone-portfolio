@@ -14,9 +14,9 @@ The primary focus of this capstone is the **frontend development process, respon
 
 The completed website was deployed using **GitHub Pages**.
 
-**Live Website:** *Add your GitHub Pages URL here*
+**Live Website:** https://forensickchemist.github.io/frontend-capstone-portfolio/
 
-**Source Code:** *Add your GitHub repository URL here*
+**Source Code:** https://github.com/forensickchemist/frontend-capstone-portfolio
 
 ---
 
@@ -37,8 +37,10 @@ The process included:
 7. Adding a favicon and completing the webpage's browser presentation
 8. Testing and reviewing the website's quality
 9. Auditing the website using Lighthouse
-10. Making necessary adjustments based on the audit results
-11. Deploying the completed website using GitHub Pages
+10. Investigating Lighthouse findings
+11. Making targeted performance and best-practice improvements
+12. Re-running Lighthouse audits to validate the changes
+13. Deploying the completed website using GitHub Pages
 
 The project demonstrates my ability to:
 
@@ -53,8 +55,10 @@ The project demonstrates my ability to:
 * Implement responsive typography
 * Consider different screen sizes and user preferences
 * Evaluate a website using Lighthouse
+* Investigate performance and best-practice findings
+* Optimize frontend assets and reduce unnecessary third-party dependencies
 * Iterate on a frontend implementation based on quality checks
-* Deploy a static website using GitHub Pages
+* Deploy a static website using GitHub Pagesbn 
 
 ---
 
@@ -102,7 +106,12 @@ The project uses CSS custom properties to centralize design decisions and make t
 
 For example, colors and typography are defined as reusable variables rather than repeatedly hardcoding the same values throughout the stylesheet.
 
-### 3. Bootstrap
+### 3. JavaScript
+JavaScript is included as part of the frontend technology stack and supports the interactive behavior of the portfolio.
+
+The project was developed primarily as a static frontend website, with HTML and CSS forming the core of the visual implementation and Bootstrap supporting responsive layouts and components.
+
+### 4. Bootstrap
 
 Bootstrap was used to support the development of a responsive frontend.
 
@@ -121,7 +130,7 @@ The project combines Bootstrap's built-in functionality with custom CSS to achie
 
 Rather than relying entirely on Bootstrap's default appearance, I used custom CSS to create a more personalized visual identity for the website.
 
-### 4. Favicon
+### 5. Favicon
 
 As part of the frontend development requirements, a favicon was added to the website.
 
@@ -155,6 +164,8 @@ Responsive Implementation
 Favicon Implementation
       ↓
 Lighthouse Audit
+      ↓
+Performance & Best-Practice Optimization
       ↓
 Refinement
       ↓
