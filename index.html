@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./index.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./images/brand/lowerwhite100.png">
+
+    <!-- HTML Meta Tags -->
+    <title>Fritz C Frontend Developer Portfolio</title>
+
+    <meta
+    name="description"
+    content="Frontend developer portfolio by Fritz C showcasing web projects, UI experiments, and modern JavaScript work with responsive and creative interfaces."
+    >
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:url" content="https://forensickchemist.github.io/stitch-portfolio/">
+    <meta property="og:type" content="website">
+
+    <meta
+    property="og:title"
+    content="Fritz C Frontend Developer Portfolio"
+    >
+
+    <meta
+    property="og:description"
+    content="Frontend developer portfolio by Fritz C showcasing web projects, UI experiments, and modern JavaScript work with responsive and creative interfaces."
+    >
+
+    <meta property="og:image" content="https://forensickchemist.github.io/stitch-portfolio/images/og-preview.png">
+
+    <!-- Twitter / X Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta
+    name="twitter:title"
+    content="Fritz C Frontend Developer Portfolio"
+    >
+
+    <meta
+    name="twitter:description"
+    content="Frontend developer portfolio by Fritz C showcasing web projects, UI experiments, and modern JavaScript work with responsive and creative interfaces."
+    >
+
+    <meta name="twitter:image" content="https://forensickchemist.github.io/stitch-portfolio/images/og-preview.png">
+
+
+</head>
+<body>
+    <a href="#landing" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!--NAVBAR START -->
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Primary navigation">
+        <div class="container-fluid">
+
+            <div class="brand ms-3 ms-lg-5">
+                <div class="logo-box">
+                    <a href="#landing" aria-label="Go to homepage"><img class="brand-logo" src="./images/brand/lowerwhite100.png" alt="Fritz C Logo"></a>
+                </div>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto pe-5">
+                <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#landing" aria-label="Go to homepage">HOME</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#projects" aria-label="Go to my projects section">MY PROJECTS</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#tools" aria-label="Go to tools section">TOOLS</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#about" aria-label="Go to about section">ABOUT</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#contact" aria-label="Go to contact section">CONTACT</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- LANDING START -->
+    <section id="landing">
+        <div class="container">
+
+            <div class="row align-items-center min-vh-100">
+
+                <!-- Main Content -->
+                <div class="col-12 landing-text text-center">
+                    <h2 class="landing-subtitle">Welcome! I'm Fritz C.</h2>
+                    <h1 class="landing-title">
+                        I build digital systems that help businesses <span class="highlight-word">grow, scale,</span> and <span class="highlight-word">operate smarter</span>
+                    </h1>
+
+                    <p class="landing-description">
+                        I design and develop modern web applications, data-driven dashboards, and automation solutions that improve performance, streamline workflows, and strengthen online presence.
+                    </p>
+
+                    <!-- Core Services -->
+                    <div class="landing-services">
+                        <div class="service-pill">
+                            Frontend Dev
+                        </div>
+                        <div class="service-pill">
+                            Backend Dev
+                        </div>
+
+                        <div class="service-pill">
+                            Data Analytics & Dashboards
+                        </div>
+
+                        <div class="service-pill">
+                            Digital Systems
+                        </div>
+                        <div class="service-pill">
+                            Automation
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="landing-buttons justify-content-center">
+
+                        <a href="#projects" class="btn btn-dark">
+                            View My Work
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline-dark">
+                            Let's Work Together
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- LANDING END -->
+
+    <!-- MY PROJECTS START -->
+    <section id="projects">
+        <div class="container">
+            <header>
+                <h3 class="pb-4">MY PROJECTS</h3>
+            </header>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJFvN-22oIeJVzDMCAavx2UlHCbLuMGvMmjg&s" class="card-img-top" alt="Preview of e-commerce API documentation and backend workflow system">
+                    <div class="card-body">
+                        <h5 class="card-title">E-commerce API Documentation</h5>
+                        <p class="card-text">
+                            Dynamic E-Commerce Workflow Management. The system features dynamic routes for order processing, real-time inventory updates, and secure user authentication. It also supports seamless automated order reporting and comprehensive product management. Documented Backend API published publicly using Postman.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://www.pass-consulting.com/fileadmin/img/pc/1_branchen/travel/travel-web-api/_ce/pass-travel-api-mobile.png" class="card-img-top" alt="Course booking API system interface and enrollment management workflow">
+                    <div class="card-body">
+                        <h5 class="card-title">Course Booking API Documentation</h5>
+                        <p class="card-text">
+                            RESTful API for managing course enrollments, featuring user registration, authentication, and retrieval of user details. Supports course creation, updates, archiving, activation, and student enrollment. Publicly documented using Postman.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://simplybook.me/build/images/trial-section/sport.37a43f7c.png" class="card-img-top" alt="Course booking web application dashboard built with MERN stack">
+                    <div class="card-body">
+                        <h5 class="card-title">Course Booking App</h5>
+                        <p class="card-text">
+                            A MERN-stack course enrollment system featuring user registration, authentication, and profile management. Authenticated users can create, update, archive, and activate courses. The platform also allows users to browse available courses and enroll seamlessly.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrAkdGUzfRAJUnI-eLOF4UvEChiGw1GIdFsg&s" class="card-img-top" alt="E-commerce platform interface with product management and analytics dashboard">
+                    <div class="card-body">
+                        <h5 class="card-title">E-commerce App</h5>
+                        <p class="card-text">
+                            MERN E-Commerce Platform. The platform features dynamic product catalog with filtering and sorting, real-time search, seamless cart updates, secure checkout, and a comprehensive admin dashboard with real-time analytics and user management capabilities.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://uizard.io/static/d82a10bf39caa5e34ad1d57cbbd03939/a8e47/ed1accfd0b959c32106122282df00f4fca048340-1440x835.png" class="card-img-top" alt="Airline booking system user interface mockup and flight reservation design">
+                    <div class="card-body">
+                        <h5 class="card-title">Airline Booking System Mockup</h5>
+                        <p class="card-text">
+                            Side Project: Conceptual design showcasing an intuitive Ul for flight search, seat selection, and booking confirmation, focusing on user experience and workflow efficiency.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTovesrOQ6lfO57GF06NKG6_yJtfI6PVsfQJA&s" class="card-img-top" alt="Interactive airline booking system prototype with reservation workflow">
+                    <div class="card-body">
+                        <h5 class="card-title">Airline Booking System Prototype</h5>
+                        <p class="card-text">
+                            Side Project: Interactive prototype simulating end-to-end airline booking functionalities, including flight search, reservation, payment processing, and real-time ticket management.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHGUXuqfLoCJMkgBo5o30FxddlZkMs7IeEoA&s" class="card-img-top" alt="AWS serverless cloud computing course project and certification graphic">
+                    <div class="card-body">
+                        <h5 class="card-title">AWS Serverless Course</h5>
+                        <p class="card-text">
+                            Short course for AWS Serverless Course.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDLv34_E4QUAtd4JH110MPd0DHCxVUUZjKnQ&s" class="card-img-top" alt="MySQL database course project and learning material preview">
+                    <div class="card-body">
+                        <h5 class="card-title">MySQL Course</h5>
+                        <p class="card-text">
+                            Short course for MySQL Course.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100 w-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Ddrcokp5KOkFQrH8onPsHB57moh-SlzJvA&s" class="card-img-top" alt="ASP.NET web development course project and learning material preview">
+                    <div class="card-body">
+                        <h5 class="card-title">ASP.NET Course</h5>
+                        <p class="card-text">
+                            Short course for ASP.NET Course.
+                        </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- MY PROJECTS END -->
+
+    <!-- TOOLS START -->
+    <section id="tools">
+        <div class="container">
+            <header>
+                <h3 class="text-center pb-5">TOOLS</h3>
+            </header>
+
+            <!-- Front End -->
+            <div class="row justify-content-center pb-5">
+                <header>
+                    <h4 class="text-center pb-2">Front End</h4>
+                </header>
+
+                <div class="col-12 col-lg-6 text-center">
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+
+                        <img src="./images/frontend/HTML5.svg" class="tool-logo" alt="HTML">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="tool-logo" alt="CSS">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" class="tool-logo" alt="Bootstrap">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" class="tool-logo" alt="Figma">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="tool-logo" alt="Javascript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" class="tool-logo" alt="ReactJS">
+                        
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back End -->
+            <div class="row justify-content-center pb-5">
+                <header>
+                    <h4 class="text-center">BACKEND</h4>
+                </header>
+
+                <div class="col-12 col-lg-6 text-center">
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" class="tool-logo" alt="NodeJS">
+                        <img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" class="tool-logo" alt="SQL">
+                        <img src="./images/backend/Python.svg" class="tool-logo" alt="Python">                        
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" class="tool-logo" alt="Django">
+                        
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Data Analysis -->
+            <div class="row justify-content-center pb-5">
+                <header>
+                    <h4 class="text-center">Data Analysis</h4>
+                </header>
+
+                <div class="col-12 col-lg-6 text-center">
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+                        
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" class="tool-logo" alt="Jupyter Notebook">
+                        <img src="https://img.icons8.com/color/600/pandas.png" class="tool-logo" alt="Pandas">
+                        <img src="https://www.svgrepo.com/show/373938/numpy.svg" class="tool-logo" alt="NumPy">
+            
+                        <img src="./images/data analysis/Excel.svg" class="tool-logo" alt="MS Excel">
+                        <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/tableau-icon-kvbk3ai0kvcv4a07kzukwn.png/tableau-icon-5i9fovyeput43a9lbxxx.png?_a=DATAiZAAZAA0" class="tool-logo" alt="Tableau">
+                        <img src="./images/data analysis/PowerBI.png" class="tool-logo" alt="Power BI">
+
+                        <img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" class="tool-logo" alt="SQL">
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Other Tools -->
+            <div class="row justify-content-center pb-4">
+                <header>
+                    <h4 class="text-center">Other Tools</h4>
+                </header>
+
+                <div class="col-12 col-lg-6 text-center">
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+                        
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" class="tool-logo" alt="VS Code">
+
+                        <img src="./images/other tools/IntelliJ IDEA.svg" class="tool-logo" alt="IntelliJ IDEA">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU7KLdKDIj97taUFQ1VRSbc5MF8vFB3f-4lw&s" class="tool-logo" alt="Anaconda">
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- TOOLS END -->
+
+    <!-- ABOUT START -->
+    <section id="about">
+        <div class="container">
+
+            <!-- Header -->
+            <header class="text-center mb-5">
+                <h3>ABOUT</h3>
+            </header>
+
+            <!-- Two Columns -->
+            <div class="row align-items-center g-4">
+
+                <!-- Left: Profile Image -->
+                <div class="col-12 col-lg-5 text-center">
+                    <img src="./images/about/memoji.jpg"
+                        alt="Developer Profile Picture"
+                        class="about-img">
+                </div>
+
+                <!-- Right: Description -->
+                <div class="col-12 col-lg-7">
+                    <div class="about-content">
+
+                        <h4 class="about-title">
+                            Hi, I'm <span class="highlight-word">Fritz</span>!
+                        </h4>
+                        <span>
+                            <h5 class="job-title">Full Stack Web Developer</h5>
+                        </span>
+                        <span>
+                            <h5 class="job-title">Data • Automation • Scalable Systems</h5>
+                        </span>
+
+
+                        <p>
+                            I'm a developer focused on building scalable web applications and data-driven systems. My work bridges frontend development, backend architecture, and analytics to create solutions that are not just functional, but operationally useful.
+                        </p>
+
+                        <p>
+                            I've worked with modern web stacks including React and Node.js, and I also build data workflows and dashboards using Python (NumPy, Pandas, Sci-kit), SQL, and visualization tools to support better decision-making.
+                        </p>
+
+                        <p>
+                            Outside of development, I stay inspired through a mix of creative and technical interests. I enjoy watching Netflix series and exploring music—discovering new artists, learning instruments, and experimenting with music production. I also collect and read graphic novels and enjoy cooking whenever I get the chance.
+                        </p>
+
+                        <p>
+                            On the technical side, I've been setting up my own home network using Proxmox and I'm currently planning to build a personal homelab server to explore system administration and infrastructure more deeply. I'm also actively learning cybersecurity fundamentals to better understand how systems are secured and how they can be improved.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- ABOUT END -->
+
+    <!-- CONTACT START -->
+    <section id="contact" class="py-5">
+        <div class="container">
+
+            <!-- Section Header -->
+            <header class="text-center mb-5">
+                <h3>LET'S <span class="highlight-word">BUILD</span> SOMETHING <span class="highlight-word">GREAT</span></h3>
+                <p>
+                    Have a project in mind? Send a message and let's connect.
+                </p>
+            </header>
+
+            <!-- Contact Content -->
+            <div class="row g-4">
+
+                <!-- Google Map -->
+                <div class="col-12 col-lg-6">
+                    <div class="card shadow border-0 h-100 map-card">
+                        <div class="card-body p-0 map-wrapper">
+                            <iframe
+                                title="Map showing Quezon City location"
+                                src="https://maps.google.com/maps?q=Quezon%20City&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                                class="map-frame"
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-12 col-lg-6">
+                    <div class="card shadow border-0 h-100">
+                        <div class="card-body contact-form">
+
+                            <h4 class="form-title">Send a Message</h4>
+
+                            <form>
+
+                                <div class="mb-3">
+                                    <label for="fullName" class="form-label">Full Name</label>
+                                    <input type="text" id="fullName" class="form-control" placeholder="Enter your name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="emailAddress" class="form-label">Email Address</label>
+                                    <input type="email" id="emailAddress" class="form-control" placeholder="name@example.com" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="inquiryType" class="form-label">Inquiry Type</label>
+                                    <select id="inquiryType" class="form-select" required>
+                                        <option selected disabled>Select an option</option>
+                                        <option>Web Development</option>
+                                        <option>Data Analytics</option>
+                                        <option>UI/UX Design</option>
+                                        <option>Collaboration</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea id="message" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-dark w-40">
+                                    Send Message
+                                </button>
+
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-row mt-5 p-4">
+                <div class="col text-center">
+
+                    <h5 class="social-title">Connect With Me</h5>
+
+                    <div class="social-container">
+
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit my LinkedIn profile">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg"
+                                alt="LinkedIn"
+                                class="social-icon-img">
+                        </a>
+
+                        <a href="https://github.com/" target="_blank" aria-label="Visit my GitHub profile">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                                alt="GitHub"
+                                class="social-icon-img">
+                        </a>
+
+                        <a href="https://www.facebook.com/" target="_blank" aria-label="Visit my Facebook profile">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg"
+                                alt="Facebook"
+                                class="social-icon-img">
+                        </a>
+
+                        <a href="https://public.tableau.com/app/discover" target="_blank" aria-label="Visit my Tableau Public profile">
+                            <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/4/tableau-icon-kvbk3ai0kvcv4a07kzukwn.png/tableau-icon-5i9fovyeput43a9lbxxx.png?_a=DATAiZAAZAA0"
+                                alt="Tableau Public"
+                                class="social-icon-img">
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- CONTACT END -->
+
+    <!-- FOOTER START -->
+    <footer id="footer">
+        <div class="container">
+
+            <div class="row footer-top g-3 d-flex justify-content-center">
+
+                <!-- Brand -->
+                <div class="brand footer-brand col-12 col-lg-3 d-flex justify-content-center">
+                    <div class="logo-box">
+                        <a href="#landing"><img class="brand-logo" src="./images/brand/lowerwhite100.png" alt="Fritz C Logo"></a>
+                    </div>
+
+                    <div class="brand-text">
+                        <span class="brand-tagline">
+                            Boredom sparked it.
+                        </span>
+                        <span class="brand-tagline">
+                            Purpose built it.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-12 col-lg-3 text-center">
+                    <h5 class="footer-title">Quick Links</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="#landing" aria-label="Go to homepage">Home</a></li>
+                        <li><a href="#projects" aria-label="Go to my projects section">Projects</a></li>
+                        <li><a href="#tools" aria-label="Go to tools section">Tools</a></li>
+                        <li><a href="#about" aria-label="Go to about section">About</a></li>
+                        <li><a href="#contact" aria-label="Go to contact section">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-12 col-lg-3 text-center">
+                    <h5 class="footer-title">Services</h5>
+
+                    <ul class="footer-links">
+                        <li>Web Development</li>
+                        <li>Business Analytics</li>
+                        <li>Social Media Management</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="row footer-bottom mt-4">
+                <div class="col text-center">
+                    <p class="copyright">
+                        © 2026 Fritz C. | All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
