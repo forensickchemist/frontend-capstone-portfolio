@@ -370,10 +370,10 @@ The final Lighthouse scores will be documented below.
 
 | Category       |           Score |
 | -------------- | --------------: |
-| Performance    | **[Add score]** |
-| Accessibility  | **[Add score]** |
-| Best Practices | **[Add score]** |
-| SEO            | **[Add score]** |
+| Performance    | **[Score to be added]** |
+| Accessibility  | **[Score to be added]** |
+| Best Practices | **[Score to be added]** |
+| SEO            | **[Score to be added]** |
 
 **Lighthouse Audit Date:** *[Add date]*
 
@@ -385,11 +385,10 @@ The final Lighthouse scores will be documented below.
 
 The following improvements were made based on the Lighthouse audit:
 
-* *[Add improvement]*
-* *[Add improvement]*
-* *[Add improvement]*
+* *[To be added]*
+* *[To be added]*
+* *[To be added]*
 
-*If no significant changes were required for a particular category, this section can be updated to explain that the audit was reviewed and the existing implementation was retained.*
 
 ---
 
